@@ -1,5 +1,5 @@
 Welcome to the tag-seo wiki!
-<!-- [ Meta Tag SEO by : Arlina``````] -->
+`<!-- [ Meta Tag SEO ] -->
 <include expiration='7d' path='*.css'/>
 <include expiration='7d' path='*.js'/>
 <include expiration='3d' path='*.gif'/>
@@ -95,5 +95,4 @@ Welcome to the tag-seo wiki!
 <meta expr:content='data:blog.pageTitle' name='twitter:title'/>
 <meta content='USER-TWITTER' name='twitter:site'/>
 <meta content='USER-TWITTER' name='twitter:creator'/>
-<meta content='summary_large_image' name='twitter:card'/>
-
+<meta content='summary_large_image' name='twitter:card'/> `
